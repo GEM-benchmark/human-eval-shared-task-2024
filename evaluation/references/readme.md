@@ -28,9 +28,9 @@ dataset_20_test = load_webnlg(webnlg_2020, 'test')
 random.seed(42)
 
 with codecs.open('0-references_D2T-1-FA_en.txt', 'w', 'utf-8') as fo:
-  # The test data on HuggingFace contains first the D2T data and then the Text-to-Triple data
+  #The test data on HuggingFace contains first the D2T data and then the Text-to-Triple data
   for dtp_test in dataset_20_test[:1779]:
-    # Get the number of reference texts for each data point
+    #Get the number of reference texts for each data point
     num_refs = len(dtp_test[1])
     # Get a random number within the range of the number of texts
     id_select = random.randint(0, num_refs-1)
