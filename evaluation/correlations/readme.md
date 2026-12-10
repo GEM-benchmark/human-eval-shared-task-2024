@@ -1,1 +1,1 @@
-Raw score files to compute item-level and system-level correlations with the final cells of the GEM24_D2T_utils.ipynb Notebook.
+Raw score files to compute item-level and system-level correlations with the final cells of the [GEM24_D2T_utils.ipynb](https://github.com/GEM-benchmark/human-eval-shared-task-2024/blob/main/GEM24_D2T_utils.ipynb) Notebook and with the [GEM24_correlations_all_SM.ipynb](https://github.com/GEM-benchmark/human-eval-shared-task-2024/blob/main/GEM24_correlations_all_SM.ipynb) Notebook.
